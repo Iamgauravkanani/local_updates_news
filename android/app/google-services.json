@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "69034853192",
+    "project_id": "live-local-news",
+    "storage_bucket": "live-local-news.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:69034853192:android:ec4f8684e8a8a6de72697d",
+        "android_client_info": {
+          "package_name": "get.localnews24.online"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrYL_KVkNRrxzVKzDsfR2xekVe9bC8M9c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
